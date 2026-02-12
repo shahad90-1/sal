@@ -1,0 +1,96 @@
+
+
+
+
+body{
+    margin:0;
+    font-family:Tahoma;
+    direction:rtl;
+    background:#f5f1e8;
+}
+
+/* الهيدر */
+header{
+    background:#800040;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:30px 50px;
+}
+
+.logo{
+    width:300px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+/* القسم الرئيسي */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+    background:#e8dfcf;
+}
+
+.btn{
+    background:#800040;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* المنتجات */
+.products{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.product-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:rgb(145, 75, 75);
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    padding:15px;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.price{
+    color:#ece6e9;
+    font-weight:bold;
+}
+
+/* تواصل */
+.contact{
+    text-align:center;
+    padding:40px;
+    background:#e8dfcf;
+}
+
+footer{
+    background:#800040;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
